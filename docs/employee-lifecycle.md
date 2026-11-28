@@ -1,0 +1,5 @@
+# Ciclo laboral
+
+Recursos Humanos puede marcar Activo, Temporalmente no disponible, En licencia, Desvinculado o Archivado. Los dos estados de salida quitan al profesional del directorio actual, del mapa actual y de los indicadores operativos. Solo Activo participa en recomendaciones y cobertura de nuevos equipos. Las personas con licencia o temporalmente no disponibles continúan en la perspectiva institucional actual.
+
+La desvinculación revoca sesiones y solicitudes vigentes, cancela tareas personales en cola o en proceso, y excluye recordatorios. Conserva documentos, publicaciones, contribuciones y motivos bajo acceso de titular autorizado o Recursos Humanos según el flujo. El historial archivado se consulta desde el panel autorizado y desde el mapa histórico. La reincorporación es una operación explícita de Recursos Humanos. Un resultado científico no modifica el estado laboral.

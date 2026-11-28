@@ -1,0 +1,32 @@
+# LinkedIn para PROINPA TalentHub
+
+Consulta de documentación oficial · 28 de noviembre de 2026, hora de Bolivia.
+
+## Vías oficiales
+
+| Vía | Autorización y contenido | Aplicabilidad |
+| --- | --- | --- |
+| Sign In with LinkedIn | OAuth 2.0 y OpenID Connect. El alcance `openid` autentica la cuenta, `profile` permite perfil básico y `email` permite correo. | Sirve para acceso o vinculación básica. La trayectoria, titulaciones, habilidades y certificaciones quedan fuera del producto OIDC. [Microsoft Learn](https://learn.microsoft.com/linkedin/consumer/integrations/self-serve/sign-in-with-linkedin-v2) |
+| Member Data Portability | Producto específico con consentimiento del miembro y permisos propios. La vía de terceros requiere alta y acceso al producto. LinkedIn describe acceso programático a los datos del miembro elegible. | LinkedIn limita la elegibilidad a miembros ubicados en la UE, EEE o Suiza según su ubicación declarada. Un miembro ubicado en Bolivia queda fuera de esta vía. [Elegibilidad de LinkedIn](https://www.linkedin.com/help/lms/answer/a6214075) · [Microsoft Learn](https://learn.microsoft.com/en-us/linkedin/dma/member-data-portability/member-data-portability-member/) |
+| Programas de socios | El portal habilita únicamente los permisos aprobados para cada producto y caso de uso. | La documentación pública consultada no ofrece un permiso autoservicio para mantener trayectorias laborales detalladas de trabajadores en Bolivia. Cualquier vía de socios exige aprobación escrita para este uso y validación de permisos, cobertura y almacenamiento. [Acceso a APIs](https://learn.microsoft.com/en-gb/linkedin/shared/authentication/getting-access) |
+| Archivo del titular | El miembro solicita sus datos desde **Configuración y privacidad → Privacidad de datos → Obtener una copia de tus datos**. LinkedIn publica una vía separada para guardar un perfil como PDF. | Alternativa operativa para Bolivia. Requiere una entrega voluntaria de la exportación y autorización institucional para el uso. [Descarga de datos](https://www.linkedin.com/help/linkedin/answer/a1339364/) · [PDF de perfil](https://www.linkedin.com/help/linkedin/answer/a541960/) |
+
+Para futuras vías aprobadas, guarda permisos y vencimiento junto al consentimiento, utiliza el flujo de código de autorización y envía los tokens exclusivamente desde el servidor. Usa reautorización al expirar, salvo confirmación contractual del mecanismo de renovación para ese producto. Microsoft documenta renovación programática para socios aprobados de Marketing Developer Platform con tiempos de 60 días para el token de acceso y 365 días para el de renovación. Estos tiempos corresponden a ese producto. [OAuth](https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow) · [Renovación programática](https://learn.microsoft.com/en-us/linkedin/shared/authentication/programmatic-refresh-tokens)
+
+Los términos de portabilidad condicionan almacenamiento y uso a una base vigente y contemplan consentimiento, eliminación a solicitud o cierre de cuenta con excepciones legales, restricciones de redistribución y obligaciones de seguridad. Cualquier integración de portabilidad deberá convertir estas condiciones en controles operativos. [Términos oficiales](https://www.linkedin.com/legal/l/portability-api-terms)
+
+## Importador operativo
+
+El contrato local admite ZIP o CSV con nombres de archivo profesionales `Positions.csv`, `Education.csv`, `Skills.csv`, `Certifications.csv`, `Languages.csv` y `Projects.csv`. El procesamiento reconoce encabezados ingleses comunes y descarta archivos fuera de esa lista, incluidos mensajes y contactos. La documentación pública describe la solicitud del archivo y la exportación en CSV. Los nombres y encabezados se probaron con un archivo ficticio representativo, pues no se solicitó una exportación personal real. El PDF solo funciona para texto compatible con el extractor y categorías que pueda reconocer. Los perfiles PDF de plantillas distintas pueden requerir los CSV. [Documentación oficial de exportación](https://www.linkedin.com/help/linkedin/answer/a1339364/)
+
+El profesional carga su exportación desde el perfil. Recursos Humanos puede seleccionar un perfil y confirmar autorización. Se conservan procedencia, fecha y estado declarado. La evidencia documental y el estado verificado siguen un flujo separado. Las habilidades ajenas al catálogo y proyectos sin vínculo se envían a la bandeja. El archivo profesional se procesa localmente.
+
+## Proveedores externos
+
+| Proveedor | Oferta y coste publicado | Incertidumbre para PROINPA |
+| --- | --- | --- |
+| People Data Labs | Person Enrichment y Person Search con atributos profesionales. La facturación de enriquecimiento suele consumir un crédito por resultado exitoso. Los importes por crédito y suscripción dependen del tramo. [Producto](https://docs.peopledatalabs.com/docs/person-enrichment-api) · [Tarifas](https://support.peopledatalabs.com/hc/en-us/articles/25794271805211-Pricing-credits) | Verificar cobertura boliviana, uso de nombre más organización, frecuencia de actualización por registro y procedencia por campo. |
+| Coresignal | Catálogo de empleados y API de consulta por créditos. El plan Mini se publica desde USD 49 al mes, con créditos y límites por plan. [Tarifas del proveedor](https://coresignal.com/pricing/) | Exigir evidencia del sector científico/agropecuario y de los derechos de incorporación al perfil institucional. |
+| Bright Data | Dataset comercial de perfiles y campos profesionales. La página anuncia precios de datasets desde USD 250 por 100 000 registros, sujetos al producto. [Dataset y precio](https://brightdata.com/products/datasets/linkedin) | La oferta comercial y el volumen anunciado no demuestran autorización de origen, precisión local ni un precio por búsqueda específica. |
+
+Las fuentes revisadas no aportan una medición comparable para Bolivia, investigación o sector agropecuario. La viabilidad queda sin demostrar hasta revisar licencia, actualización, trazabilidad, transferencias, corrección y eliminación, además de una muestra autorizada. La opción implementada es el archivo voluntario. Los proveedores comerciales quedaron sin contratar, consultar o conectar.

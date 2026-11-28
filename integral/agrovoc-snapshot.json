@@ -1,0 +1,681 @@
+[
+  {
+    "term": "Agricultura sostenible",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_33561",
+      "prefLabel": [
+        {
+          "lang": "zh",
+          "value": "可持续农业"
+        },
+        {
+          "lang": "ru",
+          "value": "устойчивое сельское хозяйство"
+        },
+        {
+          "lang": "ar",
+          "value": "الزراعة المستدامة"
+        },
+        {
+          "lang": "en",
+          "value": "sustainable agriculture"
+        },
+        {
+          "lang": "es",
+          "value": "Agricultura sostenible"
+        },
+        {
+          "lang": "fr",
+          "value": "agriculture durable"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "zh",
+          "value": "可持续发展农业"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_2807"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_98778f1a"
+      ],
+      "related": [
+        "http://aims.fao.org/aos/agrovoc/c_24dbe657",
+        "http://aims.fao.org/aos/agrovoc/c_9088686a",
+        "http://aims.fao.org/aos/agrovoc/c_33560"
+      ]
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Ciencias del suelo",
+    "concept": null,
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Control biológico",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_918",
+      "prefLabel": [
+        {
+          "lang": "zh",
+          "value": "生物防治"
+        },
+        {
+          "lang": "ru",
+          "value": "биологическая борьба"
+        },
+        {
+          "lang": "ar",
+          "value": "مكافحة بيولوجية"
+        },
+        {
+          "lang": "en",
+          "value": "biological control"
+        },
+        {
+          "lang": "es",
+          "value": "Control biológico"
+        },
+        {
+          "lang": "fr",
+          "value": "lutte biologique"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "es",
+          "value": "Lucha biológica"
+        },
+        {
+          "lang": "zh",
+          "value": "生防"
+        },
+        {
+          "lang": "ru",
+          "value": "биологические методы борьбы с вредителями"
+        },
+        {
+          "lang": "ru",
+          "value": "биометод"
+        },
+        {
+          "lang": "fr",
+          "value": "technique biologique de lutte"
+        },
+        {
+          "lang": "es",
+          "value": "Biocontrol"
+        },
+        {
+          "lang": "en",
+          "value": "biological techniques (pest control)"
+        },
+        {
+          "lang": "en",
+          "value": "biocontrol"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_5728"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_1381746002639",
+        "http://aims.fao.org/aos/agrovoc/c_7400"
+      ],
+      "related": [
+        "http://aims.fao.org/aos/agrovoc/c_d7f289d6",
+        "http://aims.fao.org/aos/agrovoc/c_dce112dd"
+      ]
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Edafología",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_7188",
+      "prefLabel": [
+        {
+          "lang": "zh",
+          "value": "土壤科学"
+        },
+        {
+          "lang": "ru",
+          "value": "почвоведение"
+        },
+        {
+          "lang": "ar",
+          "value": "علوم التربة"
+        },
+        {
+          "lang": "en",
+          "value": "soil sciences"
+        },
+        {
+          "lang": "es",
+          "value": "Ciencia del suelo"
+        },
+        {
+          "lang": "fr",
+          "value": "sciences du sol"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "es",
+          "value": "Edafología"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_2438"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_15699",
+        "http://aims.fao.org/aos/agrovoc/c_13187",
+        "http://aims.fao.org/aos/agrovoc/c_8688"
+      ],
+      "related": []
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Fitopatología",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_5974",
+      "prefLabel": [
+        {
+          "lang": "zh",
+          "value": "植物病理学"
+        },
+        {
+          "lang": "ru",
+          "value": "фитопатология"
+        },
+        {
+          "lang": "ar",
+          "value": "علم أمراض النبات"
+        },
+        {
+          "lang": "en",
+          "value": "plant pathology"
+        },
+        {
+          "lang": "es",
+          "value": "Fitopatología"
+        },
+        {
+          "lang": "fr",
+          "value": "pathologie végétale"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "ru",
+          "value": "патология растений"
+        },
+        {
+          "lang": "fr",
+          "value": "phytopathologie"
+        },
+        {
+          "lang": "es",
+          "value": "Patología de las plantas"
+        },
+        {
+          "lang": "en",
+          "value": "phytopathology"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_1023"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_28078",
+        "http://aims.fao.org/aos/agrovoc/c_24897"
+      ],
+      "related": []
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Fungi",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_3145",
+      "prefLabel": [
+        {
+          "lang": "es",
+          "value": "Hongo"
+        },
+        {
+          "lang": "zh",
+          "value": "真菌"
+        },
+        {
+          "lang": "ru",
+          "value": "грибы"
+        },
+        {
+          "lang": "ar",
+          "value": "فطريات"
+        },
+        {
+          "lang": "en",
+          "value": "Fungi"
+        },
+        {
+          "lang": "fr",
+          "value": "Champignon"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "zh",
+          "value": "高级真菌"
+        },
+        {
+          "lang": "zh",
+          "value": "真细菌"
+        },
+        {
+          "lang": "zh",
+          "value": "真菌类"
+        },
+        {
+          "lang": "zh",
+          "value": "真菌门"
+        },
+        {
+          "lang": "ru",
+          "value": "грибы высшие"
+        },
+        {
+          "lang": "ru",
+          "value": "грибы настоящие"
+        },
+        {
+          "lang": "ru",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "ru",
+          "value": "Eumycota"
+        },
+        {
+          "lang": "fr",
+          "value": "Fungi superior"
+        },
+        {
+          "lang": "fr",
+          "value": "True fungi"
+        },
+        {
+          "lang": "fr",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "fr",
+          "value": "Fungi"
+        },
+        {
+          "lang": "fr",
+          "value": "Eumycota"
+        },
+        {
+          "lang": "es",
+          "value": "Fungi superior"
+        },
+        {
+          "lang": "es",
+          "value": "True fungi"
+        },
+        {
+          "lang": "es",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "es",
+          "value": "Fungí"
+        },
+        {
+          "lang": "es",
+          "value": "Eumycota"
+        },
+        {
+          "lang": "en",
+          "value": "Fungi superior"
+        },
+        {
+          "lang": "en",
+          "value": "True fungi"
+        },
+        {
+          "lang": "en",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "en",
+          "value": "Eumycota"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_330944"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_331236",
+        "http://aims.fao.org/aos/agrovoc/c_331235",
+        "http://aims.fao.org/aos/agrovoc/c_331216",
+        "http://aims.fao.org/aos/agrovoc/c_331215",
+        "http://aims.fao.org/aos/agrovoc/c_37509",
+        "http://aims.fao.org/aos/agrovoc/c_31636",
+        "http://aims.fao.org/aos/agrovoc/c_31635",
+        "http://aims.fao.org/aos/agrovoc/c_31535",
+        "http://aims.fao.org/aos/agrovoc/c_2587",
+        "http://aims.fao.org/aos/agrovoc/c_34097",
+        "http://aims.fao.org/aos/agrovoc/c_4956",
+        "http://aims.fao.org/aos/agrovoc/c_8480"
+      ],
+      "related": [
+        "http://aims.fao.org/aos/agrovoc/c_05cd5033",
+        "http://aims.fao.org/aos/agrovoc/c_112"
+      ]
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Gestión ambiental",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_37875",
+      "prefLabel": [
+        {
+          "lang": "ar",
+          "value": "الإدارة البيئية"
+        },
+        {
+          "lang": "zh",
+          "value": "环境管理"
+        },
+        {
+          "lang": "en",
+          "value": "environmental management"
+        },
+        {
+          "lang": "es",
+          "value": "Gestión ambiental"
+        },
+        {
+          "lang": "fr",
+          "value": "gestion de l'environnement"
+        },
+        {
+          "lang": "ru",
+          "value": "управление окружающей средой"
+        }
+      ],
+      "altLabel": [],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_16086"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_0fafbb81",
+        "http://aims.fao.org/aos/agrovoc/c_d6880c3d",
+        "http://aims.fao.org/aos/agrovoc/c_2595",
+        "http://aims.fao.org/aos/agrovoc/c_37876"
+      ],
+      "related": []
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Hongos",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_3145",
+      "prefLabel": [
+        {
+          "lang": "es",
+          "value": "Hongo"
+        },
+        {
+          "lang": "zh",
+          "value": "真菌"
+        },
+        {
+          "lang": "ru",
+          "value": "грибы"
+        },
+        {
+          "lang": "ar",
+          "value": "فطريات"
+        },
+        {
+          "lang": "en",
+          "value": "Fungi"
+        },
+        {
+          "lang": "fr",
+          "value": "Champignon"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "zh",
+          "value": "高级真菌"
+        },
+        {
+          "lang": "zh",
+          "value": "真细菌"
+        },
+        {
+          "lang": "zh",
+          "value": "真菌类"
+        },
+        {
+          "lang": "zh",
+          "value": "真菌门"
+        },
+        {
+          "lang": "ru",
+          "value": "грибы высшие"
+        },
+        {
+          "lang": "ru",
+          "value": "грибы настоящие"
+        },
+        {
+          "lang": "ru",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "ru",
+          "value": "Eumycota"
+        },
+        {
+          "lang": "fr",
+          "value": "Fungi superior"
+        },
+        {
+          "lang": "fr",
+          "value": "True fungi"
+        },
+        {
+          "lang": "fr",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "fr",
+          "value": "Fungi"
+        },
+        {
+          "lang": "fr",
+          "value": "Eumycota"
+        },
+        {
+          "lang": "es",
+          "value": "Fungi superior"
+        },
+        {
+          "lang": "es",
+          "value": "True fungi"
+        },
+        {
+          "lang": "es",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "es",
+          "value": "Fungí"
+        },
+        {
+          "lang": "es",
+          "value": "Eumycota"
+        },
+        {
+          "lang": "en",
+          "value": "Fungi superior"
+        },
+        {
+          "lang": "en",
+          "value": "True fungi"
+        },
+        {
+          "lang": "en",
+          "value": "Eumycetes"
+        },
+        {
+          "lang": "en",
+          "value": "Eumycota"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_330944"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_331236",
+        "http://aims.fao.org/aos/agrovoc/c_331235",
+        "http://aims.fao.org/aos/agrovoc/c_331216",
+        "http://aims.fao.org/aos/agrovoc/c_331215",
+        "http://aims.fao.org/aos/agrovoc/c_37509",
+        "http://aims.fao.org/aos/agrovoc/c_31636",
+        "http://aims.fao.org/aos/agrovoc/c_31635",
+        "http://aims.fao.org/aos/agrovoc/c_31535",
+        "http://aims.fao.org/aos/agrovoc/c_2587",
+        "http://aims.fao.org/aos/agrovoc/c_34097",
+        "http://aims.fao.org/aos/agrovoc/c_4956",
+        "http://aims.fao.org/aos/agrovoc/c_8480"
+      ],
+      "related": [
+        "http://aims.fao.org/aos/agrovoc/c_05cd5033",
+        "http://aims.fao.org/aos/agrovoc/c_112"
+      ]
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Microbiología",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_4800",
+      "prefLabel": [
+        {
+          "lang": "zh",
+          "value": "微生物学"
+        },
+        {
+          "lang": "ru",
+          "value": "микробиология"
+        },
+        {
+          "lang": "ar",
+          "value": "ميكروبيولوجيا"
+        },
+        {
+          "lang": "en",
+          "value": "microbiology"
+        },
+        {
+          "lang": "es",
+          "value": "Microbiología"
+        },
+        {
+          "lang": "fr",
+          "value": "microbiologie"
+        }
+      ],
+      "altLabel": [],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_925"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_25246",
+        "http://aims.fao.org/aos/agrovoc/c_8259",
+        "http://aims.fao.org/aos/agrovoc/c_768"
+      ],
+      "related": [
+        "http://aims.fao.org/aos/agrovoc/c_6270"
+      ]
+    },
+    "checkedAt": "2026-11-28"
+  },
+  {
+    "term": "Papa",
+    "concept": {
+      "uri": "http://aims.fao.org/aos/agrovoc/c_13551",
+      "prefLabel": [
+        {
+          "lang": "zh",
+          "value": "马铃薯"
+        },
+        {
+          "lang": "ru",
+          "value": "картофель (клубни)"
+        },
+        {
+          "lang": "ar",
+          "value": "بطاطا"
+        },
+        {
+          "lang": "en",
+          "value": "potatoes"
+        },
+        {
+          "lang": "es",
+          "value": "Papa"
+        },
+        {
+          "lang": "fr",
+          "value": "pomme de terre"
+        }
+      ],
+      "altLabel": [
+        {
+          "lang": "en",
+          "value": "fresh potatoes"
+        },
+        {
+          "lang": "zh",
+          "value": "爱尔兰马铃薯"
+        },
+        {
+          "lang": "ru",
+          "value": "ирландский картофель"
+        },
+        {
+          "lang": "es",
+          "value": "Patata"
+        },
+        {
+          "lang": "en",
+          "value": "Irish potatoes"
+        }
+      ],
+      "broader": [
+        "http://aims.fao.org/aos/agrovoc/c_6647"
+      ],
+      "narrower": [
+        "http://aims.fao.org/aos/agrovoc/c_10081"
+      ],
+      "related": []
+    },
+    "checkedAt": "2026-11-28"
+  }
+]

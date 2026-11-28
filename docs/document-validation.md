@@ -1,0 +1,7 @@
+# Validación documental
+
+Los límites iniciales son PDF 25 MB, DOCX y XLSX 15 MB, PNG y JPEG 10 MB, ZIP 50 MB y texto 5 MB. Administración técnica puede modificar cada tipo entre 1 y 50 MB. El servidor aplica un límite global de 71 MB de JSON por petición. Las cargas grandes deben enviarse por separado. DOCX y XLSX están sujetos, además, al límite total actual de descompresión de 16 MB.
+
+El servidor verifica contenido, firma, estructura y tamaño. PDF comprueba el marcador final y el puntero de referencias, y bloquea indicadores de cifrado y acciones activas detectables. ZIP valida integridad CRC, tamaño, cifrado, tipos y rutas. PNG y JPEG tienen controles de estructura y dimensiones. Las evidencias repetidas se detectan con SHA-256. Una carga institucional inválida genera una fila de estado, sin incorporar competencias o credenciales. Los rechazos no conservan el binario en el expediente.
+
+La detección de PDF escaneado es heurística. Los archivos válidos sin texto compatible se conservan para revisión u OCR futuro. El conjunto de controles no sustituye a un escáner de malware, un lector PDF completamente aislado ni un motor OCR. La aplicación no ejecuta macros. Extracción, compresión, carga reanudable y análisis profundo de archivos siguen sujetos al alcance local.

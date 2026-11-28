@@ -1,0 +1,5 @@
+# Editor y exportación de CV
+
+El editor de texto incorpora controles de títulos, negrita, cursiva, subrayado, listas, tablas simples y saltos de página. Presenta previsualización básica. Cada guardado crea una versión ajena al expediente, con hora y autor. Los borradores se pueden duplicar y se puede abrir y volver a guardar una versión anterior. El servidor compara con el resultado generado para marcar contenido manual. El HTML de previsualización escapa el texto.
+
+DOCX usa WordprocessingML en un archivo ZIP de Office con párrafos, texto, encabezados y tablas editables. Se verificó su estructura y la descarga en navegador. La apertura en Microsoft Word de escritorio no se verificó. El PDF es legible y reutiliza el generador local, con formato simplificado. El editor no ofrece fidelidad visual completa con Word, flujos completos de aprobación editorial ni traducción de hechos profesionales.

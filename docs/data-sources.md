@@ -1,0 +1,18 @@
+# Catálogo de fuentes
+
+| Fuente | Modalidad actual | Datos y condiciones |
+| --- | --- | --- |
+| Planilla | Local | CSV y XLSX de una hoja o JSON de objetos. Mapeo revisable, hasta 500 trabajadores. Un perfil se crea sin activar una cuenta. |
+| LinkedIn | Archivo local voluntario | ZIP, CSV de categorías permitidas y PDF de texto compatible. Véase [integración y restricciones](linkedin-integration.md). |
+| Documentos | Carga local por lotes | PDF, DOCX, XLSX, CSV o TXT con texto compatible. Adjuntos JPG, PNG y documentos sin texto legible pueden conservarse para revisión. |
+| ORCID | API pública opcional | Token de lectura y autorización institucional. Busca candidatos por nombre y recupera obras públicas del ORCID confirmado. Las búsquedas muestran coincidencias para revisión. [ORCID Search](https://info.orcid.org/documentation/api-tutorials/api-tutorial-searching-the-orcid-registry/) · [Términos de la API](https://info.orcid.org/public-client-terms-of-service/) |
+| OpenAlex | API pública opcional | Consulta autores, ORCID, afiliaciones, obras, DOI y autores asociados. Los temas son evidencia textual, nunca credenciales verificadas. La clave es opcional según la documentación vigente y sirve para ampliar el presupuesto de la cuenta. [API y autenticación](https://help.openalex.org/api/authentication/) |
+| Crossref | API pública opcional | Complementa metadatos por DOI ya asociado. Conserva fuente por obra y la ficha manual sigue disponible. [Crossref REST](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) |
+| Proyectos y roles | Eventos internos | Asociación, estado, fecha de finalización y cambios de cargo conservan historial según la entidad. |
+| Capacitación | Planilla local | Asistentes identificados por código o correo se vinculan con la capacitación. Las coincidencias ambiguas se revisan. |
+| Correo | Recepción local demostrativa | El flujo usa la importación documental. Para Microsoft 365, evaluar Exchange Application RBAC con un buzón dedicado. En Gmail, `gmail.readonly` es un scope restringido y se debe evaluar con un buzón separado. [Exchange RBAC](https://learn.microsoft.com/en-us/graph/auth-limit-mailbox-access) · [Gmail scopes](https://developers.google.com/workspace/gmail/api/auth/scopes) |
+| Carpetas | Conector local opcional | Configura una sola carpeta absoluta. Lee archivos directos disponibles, sin recorrer subcarpetas ni seguir enlaces, y conserva versión y huella. Drive, OneDrive y SharePoint quedan pendientes de una carpeta y un permiso autorizado. [Permisos de Google Drive](https://developers.google.com/workspace/drive/api/guides/api-specific-auth) · [Microsoft Graph](https://learn.microsoft.com/en-us/graph/permissions-overview) |
+| WhatsApp | Recepción local demostrativa | Admite archivos ficticios por el mismo flujo de documentos. Meta Cloud API, verificación del remitente y voz quedan por conectar. |
+| Web autorizada | Pendiente | Requiere una lista de dominios, método de acceso y derechos de reutilización por fuente, con revisión de identidad. |
+
+La aplicación trae conectores científicos ficticios para los perfiles de la planilla en la demo. Los adaptadores de APIs reales se mantienen deshabilitados en la configuración inicial y se probaron con respuestas controladas. Límites por ejecución local: hasta diez candidatos, hasta 25 obras por consulta y hasta diez DOI Crossref. El worker usa una sola tarea activa y reintentos controlados.

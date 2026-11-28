@@ -1,0 +1,6 @@
+# Fuentes de taxonomía
+
+- **AGROVOC** aporta URIs, nombres, traducciones y relaciones SKOS para el conjunto agropecuario seleccionado. La taxonomía interna distingue coincidencias exactas y próximas. [FAO](https://www.fao.org/agrovoc/es/machine-use)
+- **ESCO** dispone de API web y local para cualificaciones, ocupaciones y competencias. Es candidato para gestión y administración. El conector no está incorporado. [API de la Comisión Europea](https://esco.ec.europa.eu/en/use-esco/use-esco-services-api)
+- **OpenAlex Topics** aporta temas inferidos por obra. El conector científico existente conserva sus etiquetas como evidencia de la publicación. El mapeo institucional de identificadores Topics queda pendiente. [OpenAlex](https://help.openalex.org/data/topics/)
+- **OECD FORD** clasifica campos de investigación para estadísticas de I+D. Es candidato para reportes agregados. Falta definir un cruce institucional y validar la reutilización del conjunto. [Manual de Frascati](https://www.oecd.org/en/publications/frascati-manual-2015_9789264239012-en.html)
