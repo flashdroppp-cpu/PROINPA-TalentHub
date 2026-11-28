@@ -1,0 +1,10 @@
+import { Buffer } from 'buffer';
+globalThis.Buffer = Buffer;
+globalThis.process = globalThis.process || { env: {} };
+const _si = globalThis.setInterval.bind(globalThis), _st = globalThis.setTimeout.bind(globalThis);
+const wrap = h => ({ h, unref() { return this; }, ref() { return this; }, [Symbol.toPrimitive]() { return h; } });
+globalThis.setInterval = (...a) => wrap(_si(...a));
+globalThis.setTimeout = (...a) => wrap(_st(...a));
+const _ci = globalThis.clearInterval.bind(globalThis), _ct = globalThis.clearTimeout.bind(globalThis);
+globalThis.clearInterval = t => _ci(t && t.h !== undefined ? t.h : t);
+globalThis.clearTimeout = t => _ct(t && t.h !== undefined ? t.h : t);
