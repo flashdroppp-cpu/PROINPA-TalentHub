@@ -2,6 +2,8 @@
 
 Aplicación web local para descubrir, incorporar y mantener trayectorias profesionales, revisar excepciones, explorar capacidades y preparar equipos de investigación. La identidad visual es provisional. Las cuentas y los registros son ficticios.
 
+**Demo en línea:** https://flashdroppp-cpu.github.io/PROINPA-TalentHub/ (versión web, datos ficticios; se reinicia al recargar)
+
 ## Ejecutar la demostración
 
 1. Abre una terminal en la carpeta del proyecto. Necesitas Node.js 22 o posterior.
